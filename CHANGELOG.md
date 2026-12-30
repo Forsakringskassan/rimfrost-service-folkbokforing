@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-service-folkbokforing.
 
+## 1.2.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([2b1d0](https://github.com/Forsakringskassan/rimfrost-service-folkbokforing/commit/2b1d050017b96fa) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([31be0](https://github.com/Forsakringskassan/rimfrost-service-folkbokforing/commit/31be0f470ef68e9) renovate[bot])  
 ## 1.1.4 (2026-11-27)
 
 ### Bug Fixes
